@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Brand Links</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 420px;
+      margin: auto;
+    }
+
+    .profile-img {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: 22px;
+      margin: 10px 0 5px;
+    }
+
+    p.bio {
+      font-size: 14px;
+      opacity: 0.85;
+      margin-bottom: 30px;
+    }
+
+    .link-btn {
+      display: block;
+      background: white;
+      color: #1a1a1a;
+      text-decoration: none;
+      padding: 14px;
+      margin: 12px 0;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: 0.25s ease;
+    }
+
+    .link-btn:hover {
+      transform: scale(1.05);
+      background: #ffcc00;
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 12px;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="your-photo.jpg" alt="Profile Photo" class="profile-img" />
+
+    <h1>Your Brand Name</h1>
+    <p class="bio">Pro Audio • Headphones • Music Gear 🎧</p>
+
+    <a class="link-btn" href="https://yourstore.com">🛒 Shop Our Gear</a>
+    <a class="link-btn" href="https://instagram.com/yourpage">📸 Instagram</a>
+    <a class="link-btn" href="https://youtube.com/yourchannel">▶️ YouTube Reviews</a>
+    <a class="link-btn" href="https://wa.me/your-number">💬 WhatsApp Us</a>
+    <a class="link-btn" href="https://yourstore.com/contact">📩 Contact</a>
+
+    <div class="footer">
+      © 2026 Your Brand
+    </div>
+  </div>
+</body>
+</html>
